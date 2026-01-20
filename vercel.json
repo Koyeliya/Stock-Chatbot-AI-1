@@ -1,0 +1,6 @@
+{
+  "buildCommand": "npm run build",
+  "startCommand": "npm start",
+  "framework": "other",
+  "outputDirectory": "dist"
+}
